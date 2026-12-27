@@ -1,0 +1,6 @@
+# Keep the demo on this computer only, and send no usage statistics.
+[server]
+address = "localhost"
+
+[browser]
+gatherUsageStats = false

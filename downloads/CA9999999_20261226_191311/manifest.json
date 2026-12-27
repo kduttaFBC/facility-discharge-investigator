@@ -1,0 +1,44 @@
+[
+  {
+    "file": "CA9999999_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA9999999&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA9999999",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T03:13:11.972981+00:00",
+    "http_status": 200,
+    "bytes": 1156,
+    "sha256": "2e794ca3a6f04e57158afbe71352d6aee7304a5a9eac26ff6522a03aa83a2993",
+    "error": null
+  },
+  {
+    "file": "CA9999999_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA9999999&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA9999999",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T03:13:14.717234+00:00",
+    "http_status": 200,
+    "bytes": 79,
+    "sha256": "a290da10f67be5cd11ca51be8d15885ccb3a9f14d4d02d085ea0123742f7d1e0",
+    "error": null
+  },
+  {
+    "file": "CA9999999_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA9999999",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA9999999"
+    },
+    "retrieved_at_utc": "2026-12-27T03:13:17.229736+00:00",
+    "http_status": 200,
+    "bytes": 72,
+    "sha256": "b38f04220ce1f3369bfa1b2726c9af7db4ef8cb681bb0384186fbdfa7836e573",
+    "error": null
+  }
+]

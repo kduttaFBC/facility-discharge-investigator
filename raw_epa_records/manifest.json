@@ -1,0 +1,451 @@
+[
+  {
+    "file": "docs_web_services.html",
+    "url": "https://echo.epa.gov/tools/web-services",
+    "params": {},
+    "retrieved_at_utc": "2026-12-27T02:46:37.834234+00:00",
+    "http_status": 200,
+    "bytes": 77008,
+    "sha256": "05ff7ca7a20847ff252e428b3e4e87c993f734fad02948c4cd62c6984c7f2ba4",
+    "error": null
+  },
+  {
+    "file": "docs_effluent_charts.html",
+    "url": "https://echo.epa.gov/tools/web-services/effluent-charts",
+    "params": {},
+    "retrieved_at_utc": "2026-12-27T02:46:40.630318+00:00",
+    "http_status": 200,
+    "bytes": 69145,
+    "sha256": "1f00320ff78de9386203b13daec11af7be28bfcec5c8e583e459d499a1baf00e",
+    "error": null
+  },
+  {
+    "file": "docs_effluent_charts_help.html",
+    "url": "https://echo.epa.gov/help/reports/effluent-charts-help",
+    "params": {},
+    "retrieved_at_utc": "2026-12-27T02:46:43.067831+00:00",
+    "http_status": 200,
+    "bytes": 101452,
+    "sha256": "8a8c528876a8e2676c99ee54228621bfad6f91770d3ea8e95a72b80378885d1a",
+    "error": null
+  },
+  {
+    "file": "facility_search_columns.json",
+    "url": "https://echodata.epa.gov/echo/cwa_rest_services.metadata?output=JSON",
+    "params": {
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:46:45.529307+00:00",
+    "http_status": 200,
+    "bytes": 66100,
+    "sha256": "35e889c45ba23498f5541a22b35ccd2b387236628c3704607b4e87f64e0251fb",
+    "error": null
+  },
+  {
+    "file": "california_search.json",
+    "url": "https://echodata.epa.gov/echo/cwa_rest_services.get_facilities?output=JSON&p_st=CA&p_maj=Y&responseset=1000",
+    "params": {
+      "output": "JSON",
+      "p_st": "CA",
+      "p_maj": "Y",
+      "responseset": "1000"
+    },
+    "retrieved_at_utc": "2026-12-27T02:46:48.223748+00:00",
+    "http_status": 200,
+    "bytes": 342,
+    "sha256": "c64ba1902b6619ace20352164f596b7800ff38fee3176d880b1fa4a1fc2abef9",
+    "error": null
+  },
+  {
+    "file": "california_facilities.json",
+    "url": "https://echodata.epa.gov/echo/cwa_rest_services.get_qid?output=JSON&qid=539&pageno=1",
+    "params": {
+      "output": "JSON",
+      "qid": "539",
+      "pageno": "1"
+    },
+    "retrieved_at_utc": "2026-12-27T02:46:50.757672+00:00",
+    "http_status": 200,
+    "bytes": 175354,
+    "sha256": "b456c6d718b5c86e40ad31667a6143f71542157a27b26d2c3c932f88ddb1cf35",
+    "error": null
+  },
+  {
+    "file": "CA0005134_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0005134&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0005134",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:46:53.765023+00:00",
+    "http_status": 200,
+    "bytes": 3119192,
+    "sha256": "eb0052b80c22bc26897299646e7af577a5e4a3c5db0c19c3b66743fb46941b57",
+    "error": null
+  },
+  {
+    "file": "CA0005134_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0005134&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0005134",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:46:58.620254+00:00",
+    "http_status": 200,
+    "bytes": 8081704,
+    "sha256": "9b3adb6af0ddf8dd05172fc2ff7c5424b200576e43a0a7a4b9a2f8241a3c3d58",
+    "error": null
+  },
+  {
+    "file": "CA0005134_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0005134",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0005134"
+    },
+    "retrieved_at_utc": "2026-12-27T02:47:12.303287+00:00",
+    "http_status": 200,
+    "bytes": 608250,
+    "sha256": "ed4692baf882f05248996a1b10a546f2ac79aab8c5090a8d16d58de44a80dc12",
+    "error": null
+  },
+  {
+    "file": "CA0005053_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0005053&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0005053",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:47:16.332290+00:00",
+    "http_status": 200,
+    "bytes": 1121857,
+    "sha256": "a8f5314eba43c47f4d8b4dc3e590e03093e8a441438926bac323a7bd868a2342",
+    "error": null
+  },
+  {
+    "file": "CA0005053_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0005053&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0005053",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:47:19.659911+00:00",
+    "http_status": 200,
+    "bytes": 2940821,
+    "sha256": "f633e070cfcf02ef244616ac509d8cae8717e771bf6e3e697a87bd0dc2413aa4",
+    "error": null
+  },
+  {
+    "file": "CA0005053_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0005053",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0005053"
+    },
+    "retrieved_at_utc": "2026-12-27T02:47:27.251501+00:00",
+    "http_status": 200,
+    "bytes": 211858,
+    "sha256": "dc4830eea80f7c56bfd632cbe7d62b915b5b50e8d34a8e540cf65fd77709ede4",
+    "error": null
+  },
+  {
+    "file": "CA0005550_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0005550&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0005550",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:47:30.405992+00:00",
+    "http_status": 200,
+    "bytes": 7681946,
+    "sha256": "2af213984a811a5faed060df9e766255f2d8009825732d6cfa81a5aad2ca79f3",
+    "error": null
+  },
+  {
+    "file": "CA0005550_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0005550&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0005550",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:47:39.889451+00:00",
+    "http_status": 200,
+    "bytes": 19487000,
+    "sha256": "2b2faa9e64330674c53e813dc4052a9a0abfaeafe39f505ba05931ff1cf0e701",
+    "error": null
+  },
+  {
+    "file": "CA0005550_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0005550",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0005550"
+    },
+    "retrieved_at_utc": "2026-12-27T02:48:07.829027+00:00",
+    "http_status": 200,
+    "bytes": 299192,
+    "sha256": "c13cc7b14b265dbf289ff251178584974cf183ae5ab0f5fe105d6d581fd4c376",
+    "error": null
+  },
+  {
+    "file": "CA0005789_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0005789&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0005789",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:48:11.606808+00:00",
+    "http_status": 200,
+    "bytes": 6355307,
+    "sha256": "7db889d61c6dfe518988353ba277cb1a7cf8cd7672d2cc58d92abe50185a28e1",
+    "error": null
+  },
+  {
+    "file": "CA0005789_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0005789&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0005789",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:48:18.926089+00:00",
+    "http_status": 200,
+    "bytes": 16053854,
+    "sha256": "e673795a6266737816ffadbd7f3ca934b79b99e68be4bde00bd02a643ad607cc",
+    "error": null
+  },
+  {
+    "file": "CA0005789_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0005789",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0005789"
+    },
+    "retrieved_at_utc": "2026-12-27T02:48:44.289838+00:00",
+    "http_status": 200,
+    "bytes": 110404,
+    "sha256": "f6cd38b4d28c20d69b5c6e0dd20a6f497ef1d4e77e2175856dde4cd30409c488",
+    "error": null
+  },
+  {
+    "file": "CA0004961_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0004961&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0004961",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:48:47.383187+00:00",
+    "http_status": 200,
+    "bytes": 6513286,
+    "sha256": "a5410ba22cb7da84cb049d7963cedf70d6e0281eff24f540331fa530823eb729",
+    "error": null
+  },
+  {
+    "file": "CA0004961_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0004961&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0004961",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:48:54.947629+00:00",
+    "http_status": 200,
+    "bytes": 16258148,
+    "sha256": "42640f14185cb65fb6c21f0760fe0c4aaaddbe619b88e811e9c128f335a01831",
+    "error": null
+  },
+  {
+    "file": "CA0004961_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0004961",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0004961"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:14.768130+00:00",
+    "http_status": 200,
+    "bytes": 245553,
+    "sha256": "3a9b5488b120f2c91152b75ff451b6775c46c4c5db8895fb169360682b3be2ef",
+    "error": null
+  },
+  {
+    "file": "CA0005240_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0005240&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0005240",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:18.351817+00:00",
+    "http_status": 200,
+    "bytes": 1551083,
+    "sha256": "f6c1e0d10f921809d1e14af40d5d44893dbbc0efbcb619cb2e78a01f2cd9f583",
+    "error": null
+  },
+  {
+    "file": "CA0005240_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0005240&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0005240",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:21.857623+00:00",
+    "http_status": 200,
+    "bytes": 4238453,
+    "sha256": "94d071ed621fc541a1d1785b8cfe958a43d37ad5b4cf2d9d5fecdaec383186c0",
+    "error": null
+  },
+  {
+    "file": "CA0005240_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0005240",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0005240"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:29.605108+00:00",
+    "http_status": 200,
+    "bytes": 78352,
+    "sha256": "57ddc73d22764f9687f1fec08a06143b9e124f0b775e78222bb270443343f5c5",
+    "error": null
+  },
+  {
+    "file": "CA0005002_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0005002&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0005002",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:32.715047+00:00",
+    "http_status": 200,
+    "bytes": 648750,
+    "sha256": "21e98a757a57d2651ebfe1bef484f63cbe9caf8348879996a691bec8690d4d54",
+    "error": null
+  },
+  {
+    "file": "CA0005002_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0005002&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0005002",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:35.773985+00:00",
+    "http_status": 200,
+    "bytes": 1704954,
+    "sha256": "0dfe5a8ec02d81955f0e43d2b33b76dfa3a35a7cab0170a87c0c8d0ad76ccc27",
+    "error": null
+  },
+  {
+    "file": "CA0005002_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0005002",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0005002"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:40.581925+00:00",
+    "http_status": 200,
+    "bytes": 40292,
+    "sha256": "09db09377c36690bf3226350ad0e5393dd02c5941e064c514592db5e65ad5e91",
+    "error": null
+  },
+  {
+    "file": "CA0000337_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0000337&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0000337",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:43.675988+00:00",
+    "http_status": 200,
+    "bytes": 2496893,
+    "sha256": "cea00981f5321d4075f2f2b12036b2f56a6a04d9de22f9ab39c3406fd3a143ba",
+    "error": null
+  },
+  {
+    "file": "CA0000337_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0000337&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0000337",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:47.570044+00:00",
+    "http_status": 200,
+    "bytes": 6174743,
+    "sha256": "f6bf86eae066233e877e372b06a553cb697efd5c3ffb82de1cb0f904597d9143",
+    "error": null
+  },
+  {
+    "file": "CA0000337_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0000337",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0000337"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:55.395428+00:00",
+    "http_status": 200,
+    "bytes": 134363,
+    "sha256": "7f5748e228f6c5f2b68542f2c2fda36edbdd8cfb5675ba6f02b8ab1e1c876898",
+    "error": null
+  },
+  {
+    "file": "CA0001309_effluent.csv",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.download_effluent_chart?p_id=CA0001309&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026",
+    "params": {
+      "p_id": "CA0001309",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026"
+    },
+    "retrieved_at_utc": "2026-12-27T02:49:58.517831+00:00",
+    "http_status": 200,
+    "bytes": 5701726,
+    "sha256": "69e65ee1ccc64999972d87b95e92bcaee5dfe9e8637f3b900f165af4e3e063d7",
+    "error": null
+  },
+  {
+    "file": "CA0001309_effluent.json",
+    "url": "https://echodata.epa.gov/echo/eff_rest_services.get_effluent_chart?p_id=CA0001309&start_date=12%2F26%2F2023&end_date=12%2F26%2F2026&output=JSON",
+    "params": {
+      "p_id": "CA0001309",
+      "start_date": "12/26/2023",
+      "end_date": "12/26/2026",
+      "output": "JSON"
+    },
+    "retrieved_at_utc": "2026-12-27T02:50:05.648262+00:00",
+    "http_status": 200,
+    "bytes": 15560510,
+    "sha256": "21b4041e1becd740b10e3ad214a8a43a23ad0e5e90555246d8d8b968425dc076",
+    "error": null
+  },
+  {
+    "file": "CA0001309_facility_report.json",
+    "url": "https://echodata.epa.gov/echo/dfr_rest_services.get_dfr?output=JSON&p_id=CA0001309",
+    "params": {
+      "output": "JSON",
+      "p_id": "CA0001309"
+    },
+    "retrieved_at_utc": "2026-12-27T02:50:39.141774+00:00",
+    "http_status": 200,
+    "bytes": 40590,
+    "sha256": "4c7be4d8795ce94188f259372c1aa512385c6e8efad3ef9a46787d4bd16ecbed",
+    "error": null
+  }
+]
